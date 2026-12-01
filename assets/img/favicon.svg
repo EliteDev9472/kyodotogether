@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 48 48" width="48" height="48" role="img" aria-label="Kyodo Together">
+  <rect x="-24" y="-24" width="48" height="48" rx="9" fill="#f2f0ea"/>
+  <g fill="none" stroke="#2f6b53" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -17 17 13 -17 13Z"/>
+    <path d="M-8.4 -2H8.4"/>
+    <path d="M-12.8 6.4H12.8"/>
+  </g>
+  <g fill="none" stroke="#b4812e" stroke-width="3.1" stroke-linecap="round">
+    <path d="M-6 -11.5 6 -21"/>
+    <path d="M6 -11.5 -6 -21"/>
+  </g>
+</svg>
